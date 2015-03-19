@@ -28,7 +28,7 @@ Once the plugin is installed and working, you can import goGPS Java by clicking 
 ![select repo source](https://github.com/nro2dai/gogps/wiki/images/ss2.png) 
 
 
-The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/nro2dai/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
+The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/goGPS-Project/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
 
 ![source Git repo](https://github.com/nro2dai/gogps/wiki/images/ss3.png) 
 
