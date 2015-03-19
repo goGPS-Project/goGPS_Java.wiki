@@ -49,7 +49,7 @@ Click "Finish" button.
 
 Note that the procedure above has created a “goGPS” folder in your Eclipse workspace, containing a folder “src” and a file “pom.xml”, “data”, “test” folders inside “goGPS”.
 
-Within the “data” folder you can place the RINEX files contained in the archive “data.zip” available in the Github (https://github.com/nro2dai/gogps/wiki/data.zip).
+Within the “data” folder you can place the RINEX files contained in the archive “data.zip” available in the Github (https://github.com/goGPS-Project/goGPS/wiki/data.zip).
 
 ![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png)
 
