@@ -10,11 +10,11 @@ The first of all, download and install Eclipse (here we are using “Eclipse Sta
 
 After installing Eclipse, you are ready to install the Maven plugin. Start Eclipse and access the workbench and click on “Help” – “Eclipse Marketplace…”. Then search “Maven” (note that some recent versions of Eclipse may have the Maven plugin already installed)
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/04a.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/04a.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss1.png) 
 
 Click the “Install” button in “Maven Integration for Eclipse (Juno and newer)” and go through the following windows.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/05a.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/05a.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss2.png) 
 
 Please note that installing these two Eclipse plugins does not necessarily mean that your system is already equipped with Maven. Depending on which operating system you are using, you might already have them installed or not. Please check your system and install the software package if necessary.
 
@@ -22,7 +22,7 @@ In case you are working behind a proxy server, you will need to setup Eclipse an
 
 Once the plugin is installed and working, you can import goGPS Java by clicking on “File” – “Import…”, opening the “Git” folder and selecting “Projects from Git”.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/06.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/06.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss3.png) 
 
 ![select import](https://github.com/nro2dai/gogps/wiki/images/ss1.png) 
 ![select repo source](https://github.com/nro2dai/gogps/wiki/images/ss2.png) 
