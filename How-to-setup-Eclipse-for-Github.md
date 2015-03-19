@@ -43,9 +43,10 @@ Click "Next".
 Wait until downloading the codes finish.  
 Choose "Import as general project" and click "Next"
 ![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss9.png) 
-![](https://github.com/goGPS-Project/goGPS/wiki/images/ss10.png) 
 
 Click "Finish" button.
+
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss10.png) 
 
 Note that the procedure above has created a “goGPS” folder in your Eclipse workspace, containing a folder “src” and a file “pom.xml”, “data”, “test” folders inside “goGPS”.
 
