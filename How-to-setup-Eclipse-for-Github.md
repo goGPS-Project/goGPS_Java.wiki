@@ -28,7 +28,7 @@ Once the plugin is installed and working, you can import goGPS Java by clicking 
 ![select repo source](https://github.com/nro2dai/gogps/wiki/images/ss2.png) 
 
 
-The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/goGPS-Project/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
+The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/nro2dai/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
 
 ![source Git repo](https://github.com/nro2dai/gogps/wiki/images/ss3.png) 
 
@@ -49,62 +49,11 @@ Click "Finish" button.
 
 Note that the procedure above has created a “goGPS” folder in your Eclipse workspace, containing a folder “src” and a file “pom.xml”, “data”, “test” folders inside “goGPS”.
 
-Within the “data” folder you can place the RINEX files contained in the archive “data.zip” available in the “Downloads” tab on goGPS Google code webpage (http://code.google.com/p/gogps/downloads/list).
+Within the “data” folder you can place the RINEX files contained in the archive “data.zip” available in the Github (https://github.com/nro2dai/gogps/wiki/data.zip).
 
 ![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png)
 
 If you have your own RINEX data available, you can place them in the “data” folder, but keep in mind that you will need to modify the paths leading to these files in “TestGoGPS.java”.
-
-It is then needed to set the “.project” and “.classpath” files as follows. They must be placed in the “gogps” folder, together with the “pom.xml” file.
-
-Input Project name. For example, "gogps-git". and click "Finish" button. 
-
-
-#### .project ####
-
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<projectDescription>
-	<name>gogps</name>
-	<comment></comment>
-	<projects>
-	</projects>
-	<buildSpec>
-		<buildCommand>
-			<name>org.eclipse.jdt.core.javabuilder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>
-	</buildSpec>
-	<natures>
-		<nature>org.eclipse.jdt.core.javanature</nature>
-	</natures>
-	<linkedResources>
-		<link>
-			<name>gogpsproject</name>
-			<type>2</type>
-	<locationURI>PROJECT_LOC/src/test/java/org/gogpsproject</locationURI>
-		</link>
-	</linkedResources>
-</projectDescription>
-```
-
-#### .classpath ####
-
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<classpath>
-	<classpathentry including="**/*.java" kind="src" output="target/classes" path="src/main/java"/>
-	<classpathentry excluding="**" kind="src" output="target/classes" path="src/main/resources"/>
-	<classpathentry kind="src" output="target/test-classes" path="src/test/java"/>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.6"/>
-	<classpathentry kind="output" path="target/classes"/>
-</classpath>
-```
-
-After having prepared the “.project” and “.classpath” files, please close and restart Eclipse, you should see something like the following picture.
-
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/13.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/13.png)
 
 It is now time to set the project to use Maven, and to do that you can right-click on the project folder within the “Package Explorer” panel and select “Configure” – “Convert to Maven Project”.
 
