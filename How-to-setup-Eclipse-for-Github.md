@@ -26,9 +26,9 @@ Once the plugin is installed and working, you can import goGPS Java by clicking 
 
 ![](https://github.com/goGPS-Project/goGPS/wiki/images/ss4.png) 
 
-The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/goGPS-Project/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
-
 ![source Git repo](https://github.com/goGPS-Project/goGPS/wiki/images/ss5.png) 
+
+The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/goGPS-Project/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
 
 ![branch selection](https://github.com/goGPS-Project/goGPS/wiki/images/ss6.png) 
 
@@ -37,6 +37,7 @@ Click “Next” and check-in the “master” branch in Branch Selection window
 ![cloning](https://github.com/goGPS-Project/goGPS/wiki/images/ss7.png) 
 
 Click "Next".
+
 ![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss8.png) 
 
 Wait until downloading the codes finish.  
