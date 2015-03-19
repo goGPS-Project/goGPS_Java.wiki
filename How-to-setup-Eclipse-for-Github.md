@@ -38,7 +38,7 @@ Click “Next” and check-in the “master” branch in Branch Selection window
 
 Click "Next".
 
-![cloning](https://github.com/nro2dai/gogps/wiki/images/ss5a.png) 
+![cloning](https://github.com/nro2dai/gogps/wiki/images/ss5.png) 
 
 Wait until downloading the codes finish.  
 Choose "Import as general project" and click "Next"
