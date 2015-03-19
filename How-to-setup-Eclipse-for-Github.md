@@ -30,52 +30,53 @@ The “Import Projects from Git” will appear, in which it is needed to enter "
 
 ![source Git repo](https://github.com/goGPS-Project/goGPS/wiki/images/ss5.png) 
 
-Click “Next” and check-in the “master” branch in Branch Selection window.
-
 ![branch selection](https://github.com/goGPS-Project/goGPS/wiki/images/ss6.png) 
 
-Click "Next".
+Click “Next” and check-in the “master” branch in Branch Selection window.
 
 ![cloning](https://github.com/goGPS-Project/goGPS/wiki/images/ss7.png) 
 
-Wait until downloading the codes finish.  
-Choose "Import as general project" and click "Next"
+Click "Next".
 ![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss8.png) 
 
-Click "Finish" button.
+Wait until downloading the codes finish.  
+Choose "Import as general project" and click "Next"
 ![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss9.png) 
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss10.png) 
+
+Click "Finish" button.
 
 Note that the procedure above has created a “goGPS” folder in your Eclipse workspace, containing a folder “src” and a file “pom.xml”, “data”, “test” folders inside “goGPS”.
 
 Within the “data” folder you can place the RINEX files contained in the archive “data.zip” available in the Github (https://github.com/goGPS-Project/goGPS/wiki/data.zip).
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/12.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss11.png) 
 
 If you have your own RINEX data available, you can place them in the “data” folder, but keep in mind that you will need to modify the paths leading to these files in “TestGoGPS.java”.
 
 It is now time to set the project to use Maven, and to do that you can right-click on the project folder within the “Package Explorer” panel and select “Configure” – “Convert to Maven Project”.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/14.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/14.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss12.png) 
 
 Maven will download the dependencies needed by goGPS and setup the project, and after this process the “gogps” project folder in the “Package Explorer” panel should look like the following figure.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/15.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/15.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss13.png) 
 
 Let’s now create a run configuration to execute goGPS Java in post-processing. In the menu “Run”, select “Run Configurations…”.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/16.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/16.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss14.png) 
 
 Create a new configuration for a “Java Application”, name it “TestGoGPS” (or anything you like) and in the “Main” tab enter or browse to “gogps” as “Project” and “org.gogpsproject.TestGoGPS” as “Main Class”.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/17.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/17.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss15.png) 
 
 Apply, close the “Run Configurations” window and try to run goGPS by selecting “Run” – “Run As” – “TestGoGPS” or simply by clicking the green button with a white arrow as displayed in the figure.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/18.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/18.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss16.png) 
 
 If everything went well, you should see an output like in the following figure and a KML file with the result should have been created in the “test” folder.
 
-![http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/19a.png](http://wiki.gogps.googlecode.com/hg/img/EclipseSetupForGoGps/19a.png)
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss17.png) 
 
 In order to be able to run real-time applications that require a serial connection to a COM port (e.g. log data from a receiver connected to a USB port), you will also need to download the Rxtx library (http://rxtx.qbang.org/wiki/index.php/Download). Installation instructions can be found here: http://rxtx.qbang.org/wiki/index.php/Installation (NOTE: you only need to install the driver libraries, e.g. rxtxSerial.dll for Windows and librxtxSerial.so for Linux).
 A copy of the RXTX sources and compiled binaries used in the current version of goGPS Java is stored here: https://code.google.com/p/gogps/downloads/list
