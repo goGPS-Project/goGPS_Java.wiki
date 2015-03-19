@@ -24,28 +24,26 @@ Once the plugin is installed and working, you can import goGPS Java by clicking 
 
 ![](https://github.com/goGPS-Project/goGPS/wiki/images/ss3.png) 
 
-![select import](https://github.com/nro2dai/gogps/wiki/images/ss1.png) 
-![select repo source](https://github.com/nro2dai/gogps/wiki/images/ss2.png) 
-
+![](https://github.com/goGPS-Project/goGPS/wiki/images/ss4.png) 
 
 The “Import Projects from Git” will appear, in which it is needed to enter "https://github.com/goGPS-Project/goGPS.git" as the “URI”, then "Host" and "Repository path" will be filled automatically. 
 
-![source Git repo](https://github.com/goGPS-Project/goGPS/wiki/images/ss3.png) 
+![source Git repo](https://github.com/goGPS-Project/goGPS/wiki/images/ss5.png) 
 
 Click “Next” and check-in the “master” branch in Branch Selection window.
 
-![branch selection](https://github.com/goGPS-Project/goGPS/wiki/images/ss4.png) 
+![branch selection](https://github.com/goGPS-Project/goGPS/wiki/images/ss6.png) 
 
 Click "Next".
 
-![cloning](https://github.com/goGPS-Project/goGPS/wiki/images/ss5.png) 
+![cloning](https://github.com/goGPS-Project/goGPS/wiki/images/ss7.png) 
 
 Wait until downloading the codes finish.  
 Choose "Import as general project" and click "Next"
-![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss6.png) 
+![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss8.png) 
 
 Click "Finish" button.
-![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss7.png) 
+![choose](https://github.com/goGPS-Project/goGPS/wiki/images/ss9.png) 
 
 Note that the procedure above has created a “goGPS” folder in your Eclipse workspace, containing a folder “src” and a file “pom.xml”, “data”, “test” folders inside “goGPS”.
 
