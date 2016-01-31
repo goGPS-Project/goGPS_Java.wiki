@@ -1,13 +1,9 @@
-Welcome to the goGPS Project wiki!
-
-[How to setup Eclipse for Github](https://github.com/goGPS-Project/goGPS/wiki/How-to-setup-Eclipse-for-Github)
-
 **Introduction**
 
 In the current configuration goGPS is a library implementing the algorithms of its MATLAB counterpart that are considered stable and ready for a production environment. We are working on a CommandLine version; at the current stage an IDE (e.g. Eclipse ) is needed to integrate the library.
 
 goGPS needs 3 input sources to work 
-* * one ObservationsProducer for rover data 
+* one ObservationsProducer for rover data 
 * one ObservationsProducer for master data 
 * one NavigationProducer for ephemeris (needed for computing satellite orbits)
 
@@ -22,6 +18,8 @@ Currently goGPS can apply the following processing algorithms: * Kalman filter o
 The two least-squares algorithms are mainly intended for diagnosing possible anomalous results obtained with the main (Kalman filter) algorithm.
 
 **Tutorials**
+
+[How to setup Eclipse for Github](https://github.com/goGPS-Project/goGPS/wiki/How-to-setup-Eclipse-for-Github)
 
 [Live goGPS Tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/Live-goGPS)
 
