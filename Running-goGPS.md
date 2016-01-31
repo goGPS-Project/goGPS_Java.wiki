@@ -1,8 +1,11 @@
-Introduction
+**Introduction**
 
 In the current configuration goGPS is a library implementing the algorithms of its MATLAB counterpart that are considered stable and ready for a production environment. We are working on a CommandLine version; at the current stage an IDE (e.g. Eclipse ) is needed to integrate the library.
 
-goGPS needs 3 input sources to work * one ObservationsProducer for rover data * one ObservationsProducer for master data * one NavigationProducer for ephemeris (needed for computing satellite orbits)
+goGPS needs 3 input sources to work 
+* * one ObservationsProducer for rover data 
+* one ObservationsProducer for master data 
+* one NavigationProducer for ephemeris (needed for computing satellite orbits)
 
 and one or more PositionConsumer where to send computed position.
 
@@ -14,8 +17,8 @@ Currently goGPS can apply the following processing algorithms: * Kalman filter o
 
 The two least-squares algorithms are mainly intended for diagnosing possible anomalous results obtained with the main (Kalman filter) algorithm.
 
-Tutorials
+**Tutorials**
 
-LiveGoGps tutorial
+[Live goGPS Tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/Live-goGPS)
 
-PostProcessGoGps tutorial
+[PostProcessGoGps tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/PostProcessing-goGPS)
