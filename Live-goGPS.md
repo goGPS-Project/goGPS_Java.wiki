@@ -1,8 +1,8 @@
-Introduction
+**Introduction**
 
 Here the steps to perform a complete live tracking using serial connected uBlox, RTCM base station and output to a KML file.
 
-Defining rover and navigation sources
+**Defining rover and navigation sources**
 
 Open serial connection to the ublox (in this case ulox must be already configured to output RXM-RAW, AID-HUI and AID-EPH messages, NMEA messages can remain on, they are ignored)
 
@@ -14,13 +14,13 @@ ObservationsBuffer roverIn = new ObservationsBuffer(ubxSerialConn,"./roverOut.da
 
 Note: in the same time we log messages into roverOut.dat
 
-Find approx position
+**Find approx position**
 
 In order to setup a master station (VRS) we need to know current approximative position. We will use goGPS in standalone running in batch mode, it will return the approx position when the DOP value goes under 10 (fast and aproximative, does not need to be precise):
 
 GoGPS goGPSstandalone = new GoGPS(navigationIn, roverIn, null); goGPSstandalone.setDynamicModel(GoGPS.DYN_MODEL_STATIC); // retrieve initial position, do not need to be precise Coordinates initialPosition = goGPSstandalone.runCodeStandalone(10);
 
-Setup master station
+**Setup master station**
 
 Once we know current approximative position we may setup the VRS on that position:
 
@@ -30,13 +30,13 @@ and (same as rover) redirect the output into a buffer (and log messages in maste
 
 ObservationsBuffer masterIn = new ObservationsBuffer(rtcmClient,"./masterOut.dat"); masterIn.init();
 
-Setup output
+**Setup output**
 
 Define the output of computed positions:
 
 String outPath = "./out.kml"; KmlProducer kml = new KmlProducer(outPath, 2.5, 1);
 
-Live computing
+**Live computing**
 
 all input and output are ready, now we setup real precise position goGPS:
 
