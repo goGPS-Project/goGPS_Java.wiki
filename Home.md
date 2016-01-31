@@ -13,7 +13,10 @@ Note: some ObservationProducer classes may also act as NavigationProducer (e.g. 
 
 Once the sources have been defined, goGPS can run in batch mode or in background (threaded) mode, depending on whether the task is live processing or post-processing.
 
-Currently goGPS can apply the following processing algorithms: * Kalman filter on code and phase observations * Least squares adjustment on code double differences * Least squares adjustment on code standalone (i.e. without base station)
+Currently goGPS can apply the following processing algorithms: 
+* Kalman filter on code and phase observations 
+* Least squares adjustment on code double differences 
+* Least squares adjustment on code standalone (i.e. without base station)
 
 The two least-squares algorithms are mainly intended for diagnosing possible anomalous results obtained with the main (Kalman filter) algorithm.
 
