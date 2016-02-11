@@ -12,7 +12,8 @@ Open serial connection to the ublox (in this case ulox must be already configure
 redirect the stream into a buffer and use same resource as NavigationProducer (as long it produces AID-EPH):
 
     ObservationsBuffer roverIn = new ObservationsBuffer(ubxSerialConn,"./roverOut.dat"); 
-    NavigationProducer navigationIn = roverIn; roverIn.init();
+    NavigationProducer navigationIn = roverIn; 
+    roverIn.init();
 
 Note: in the same time we log messages into roverOut.dat
 
@@ -31,7 +32,8 @@ Once we know current approximative position we may setup the VRS on that positio
     RTCM3Client rtcmClient = RTCM3Client.getInstance("server.rtcm.org", 8080 /*port*/, "user", "password", "mount_point");
     rtcmClient.setVirtualReferenceStationPosition(initialPosition);
     rtcmClient.setReconnectionPolicy(RTCM3Client.CONNECTION_POLICY_RECONNECT);
-    rtcmClient.setExitPolicy(RTCM3Client.EXIT_ON_LAST_LISTENER_LEAVE); rtcmClient.init();
+    rtcmClient.setExitPolicy(RTCM3Client.EXIT_ON_LAST_LISTENER_LEAVE); 
+    rtcmClient.init();
 
 and (same as rover) redirect the output into a buffer (and log messages in masterOut.dat):
 
@@ -49,7 +51,8 @@ Define the output of computed positions:
 
 all input and output are ready, now we setup real precise position goGPS:
 
-    GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn); goGPS.setDynamicModel(GoGPS.DYN_MODEL_CONST_SPEED);
+    GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn); 
+    goGPS.setDynamicModel(GoGPS.DYN_MODEL_CONST_SPEED);
     goGPS.addPositionConsumerListener(kml);
 
 and run in background: 
