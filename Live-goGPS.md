@@ -21,9 +21,9 @@ Note: in the same time we log messages into roverOut.dat
 
 In order to setup a master station (VRS) we need to know current approximative position. We will use goGPS in standalone running in batch mode, it will return the approx position when the DOP value goes under 10 (fast and aproximative, does not need to be precise):
 
-    GoGPS goGPSstandalone = new GoGPS(navigationIn, roverIn, null); 
-    goGPSstandalone.setDynamicModel(GoGPS.DYN_MODEL_STATIC); // retrieve initial position, do not need to be precise 
-    Coordinates initialPosition = goGPSstandalone.runCodeStandalone(10);
+    Coordinates initialPosition = new GoGPS(navigationIn, roverIn, null) 
+          .setDynamicModel(GoGPS.DYN_MODEL_STATIC); // retrieve initial position, do not need to be precise 
+          .runCodeStandalone(10);
 
 **Setup master station**
 
@@ -51,17 +51,18 @@ Define the output of computed positions:
 
 all input and output are ready, now we setup real precise position goGPS:
 
-    GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn); 
-    goGPS.setDynamicModel(GoGPS.DYN_MODEL_CONST_SPEED);
-    goGPS.addPositionConsumerListener(kml);
+    GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn) 
+           .setDynamicModel(GoGPS.DYN_MODEL_CONST_SPEED);
+           .addPositionConsumerListener(kml)
 
 and run in background: 
 
-    goGPS.runThreadMode(GoGPS.RUN_MODE_KALMAN_FILTER); // will run and exit immediately
+           .runThreadMode(GoGPS.RUN_MODE_KALMAN_FILTER); // will run and exit immediately
 
 in this mode it will process data until data comes from the sources. To stop it is needed to close the sources:
 
-    Thread.sleep(120*1000); // stop after 2 minutes roverIn.release(true,10000); // release and close rover
+    goGPS.runFor(120); // stop after 2 minutes 
+    roverIn.release(true,10000); // release and close rover
     masterIn.release(true,10000); // release and close master 
     navigationIn.release(true,10000); // release and close navigation...well since is same as roverIn it was already closed
 
