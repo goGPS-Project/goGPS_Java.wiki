@@ -29,10 +29,10 @@ In order to setup a master station (VRS) we need to know current approximative p
 
 Once we know current approximative position we may setup the VRS on that position:
 
-    RTCM3Client rtcmClient = RTCM3Client.getInstance("server.rtcm.org", 8080 /*port*/, "user", "password", "mount_point");
-    rtcmClient.setVirtualReferenceStationPosition(initialPosition);
-    rtcmClient.setReconnectionPolicy(RTCM3Client.CONNECTION_POLICY_RECONNECT);
-    rtcmClient.setExitPolicy(RTCM3Client.EXIT_ON_LAST_LISTENER_LEAVE); 
+    RTCM3Client rtcmClient = RTCM3Client.getInstance("server.rtcm.org", 8080 /*port*/, "user", "password", "mount_point")
+      .setVirtualReferenceStationPosition(initialPosition)
+      .setReconnectionPolicy(RTCM3Client.CONNECTION_POLICY_RECONNECT)
+      .setExitPolicy(RTCM3Client.EXIT_ON_LAST_LISTENER_LEAVE); 
     rtcmClient.init();
 
 and (same as rover) redirect the output into a buffer (and log messages in masterOut.dat):
