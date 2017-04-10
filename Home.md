@@ -26,4 +26,4 @@ The two least-squares algorithms are mainly intended for diagnosing possible ano
 
 [Live goGPS Tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/Live-goGPS)
 
-[PostProcessing goGps tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/PostProcessing-goGPS)
+[PostProcessing goGPS tutorial](https://github.com/goGPS-Project/goGPS_Java/wiki/PostProcessing-goGPS)
