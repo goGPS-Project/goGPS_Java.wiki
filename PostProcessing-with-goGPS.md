@@ -30,7 +30,7 @@ Run goGPS in batch mode, with a constant velocity dynamic model for the Kalman f
     GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn) 
                       .addPositionConsumerListener(kml) 
                       .setDynamicModel(DynamicModel.CONST_SPEED) //may be also set to constant acceleration or static  
-                      .runKalmanFilterCodePhaseDoubleDifferences();
+                      .run( RunMode.KALMAN_FILTER_CODE_PHASE_DOUBLE_DIFF );
 
 **End properly**
 
