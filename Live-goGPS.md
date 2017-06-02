@@ -22,7 +22,7 @@ Note: in the same time we log messages into roverOut.dat
 In order to setup a master station (VRS) we need to know current approximative position. We will use goGPS in standalone running in batch mode, it will return the approx position when the DOP value goes under 10 (fast and aproximative, does not need to be precise):
 
     Coordinates initialPosition = new GoGPS(navigationIn, roverIn, null) 
-          .setDynamicModel(GoGPS.DYN_MODEL_STATIC); // retrieve initial position, do not need to be precise 
+          .setDynamicModel(DynamicModel.STATIC); // retrieve initial position, do not need to be precise 
           .runCodeStandalone(10);
 
 **Setup master station**
@@ -52,12 +52,12 @@ Define the output of computed positions:
 all input and output are ready, now we setup real precise position goGPS:
 
     GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn) 
-           .setDynamicModel(GoGPS.DYN_MODEL_CONST_SPEED);
+           .setDynamicModel(DynamicModel.CONST_SPEED);
            .addPositionConsumerListener(kml)
 
 and run in background: 
 
-           .runThreadMode(GoGPS.RUN_MODE_KALMAN_FILTER); // will run and exit immediately
+           .runThreadMode(RunMode.KALMAN_FILTER); // will run and exit immediately
 
 in this mode it will process data until data comes from the sources. To stop it is needed to close the sources:
 
