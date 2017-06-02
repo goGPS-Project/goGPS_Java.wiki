@@ -27,10 +27,9 @@ Simply define ObservationsProducer classes by using the file parser needed for t
 
 Run goGPS in batch mode, with a constant velocity dynamic model for the Kalman filter
 
-    int dynamicModel = GoGPS.DYN_MODEL_CONST_SPEED; //may be also set to constant acceleration or static GoGPS 
     GoGPS goGPS = new GoGPS(navigationIn, roverIn, masterIn) 
                       .addPositionConsumerListener(kml) 
-                      .setDynamicModel(dynamicModel)
+                      .setDynamicModel(DynamicModel.CONST_SPEED) //may be also set to constant acceleration or static  
                       .runKalmanFilterCodePhaseDoubleDifferences();
 
 **End properly**
